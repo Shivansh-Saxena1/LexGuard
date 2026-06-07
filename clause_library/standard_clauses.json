@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "src_001",
+    "text": "Confidential Information means any information disclosed by the Disclosing Party to the Receiving Party, whether orally, in writing, or by any other means, that is designated as confidential or proprietary, or that reasonably should be understood to be confidential or proprietary given the nature of the information and circumstances of disclosure, including but not limited to trade secrets, technical data, know-how, research, product plans, services, customer lists, markets, software, developments, inventions, processes, designs, drawings, engineering, financial information, marketing plans, and business plans. Confidential Information shall also include information received from others that the Disclosing Party is obligated to treat as confidential. For purposes of this Agreement, information shall not be considered Confidential Information if it: (a) is or becomes publicly available without breach of this Agreement; (b) was rightfully in the Receiving Party's possession before disclosure by the Disclosing Party; (c) is independently developed by the Receiving Party without use of or reference to the Disclosing Party's Confidential Information; or (d) is rightfully received from a third party without restriction on disclosure.",
+    "clause_type": "confidentiality",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Comprehensive confidentiality definition sourced from SEC-filed NDA. The four standard carve-outs (public information, prior possession, independent development, third-party receipt) are well-established in Indian law and consistent with the definition of trade secrets under the Commercial Courts Act, 2015 and protections under the IT Act, 2000.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_002",
+    "text": "The Receiving Party shall not disclose any Confidential Information of the Disclosing Party to any third party and shall not use the Confidential Information of the Disclosing Party for any purpose other than the Purpose, without the prior written consent of the Disclosing Party. The Receiving Party shall restrict dissemination of Confidential Information to its employees, agents, and representatives who have a need to know such information for the Purpose and who are bound by confidentiality obligations no less restrictive than those contained herein.",
+    "clause_type": "confidentiality",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Standard non-disclosure and use restriction with need-to-know limitation, sourced from SEC-filed NDA. Consistent with Indian Contract Act S.27 as a reasonable restriction, and with IT Act 2000 S.43A obligations for data handling.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_003",
+    "text": "All Confidential Information provided under this Agreement shall remain the sole property of the Disclosing Party. No license, conveyance, or transfer of any intellectual property rights is granted or implied by the disclosure of Confidential Information. The Receiving Party shall not acquire any rights, title, or interest in or to the Confidential Information by virtue of this Agreement or the disclosure of Confidential Information hereunder.",
+    "clause_type": "ip",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Ownership reservation clause sourced from SEC-filed NDA. Ensures that disclosure does not transfer IP rights. Consistent with Copyright Act 1957 S.19 which requires explicit written assignment — silence on transfer means no transfer occurs.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_004",
+    "text": "Upon the written request of the Disclosing Party at any time, or upon the termination or expiration of this Agreement, the Receiving Party shall promptly return or destroy all copies of Confidential Information in its possession or control and certify in writing to the Disclosing Party that it has done so within fifteen (15) days of such request or termination.",
+    "clause_type": "confidentiality",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Return/destruction obligation sourced from SEC-filed NDA. Standard 15-day certification period is reasonable. Indian courts expect clear post-termination obligations for confidential information under general contract law principles.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_005",
+    "text": "For a period of two (2) years from the date of the last disclosure of Confidential Information, the Receiving Party shall not, directly or indirectly, solicit, induce, or attempt to induce any employee, consultant, or independent contractor of the Disclosing Party to terminate or refrain from renewing their relationship with the Disclosing Party, or to enter into a relationship with the Receiving Party or any of its affiliates for the purpose of providing services competitive with those provided by such person to the Disclosing Party.",
+    "clause_type": "non_solicitation",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "No-solicitation clause sourced from SEC-filed NDA, adapted with 2-year duration. This is narrower than a non-compete and more likely enforceable under Indian Contract Act S.27. Indian courts distinguish non-solicitation from non-compete, generally upholding reasonable no-solicitation of employees.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_006",
+    "text": "Each party agrees that, during the term of this Agreement and for a period of eighteen (18) months thereafter, neither party shall, without the prior written consent of the other party, directly or indirectly, acquire or offer to acquire, or propose to acquire, any ownership interest in or assets of the other party, or initiate or continue any discussions regarding any merger, consolidation, or business combination with the other party.",
+    "clause_type": "standstill",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Mutual standstill provision sourced from SEC-filed Mutual NDA. The 18-month duration is standard for standstill provisions in M&A contexts. Under Indian law, standstill provisions in NDAs are generally enforceable as they do not restrain trade in the traditional sense under S.27 ICA. Adapted for Indian context — if parties are Indian companies, SEBI Takeover Regulations would also apply.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Technology Research Corp./Coleman Cable Mutual NDA (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/741556/000119312511094801/dex99e3.htm"
+  },
+  {
+    "id": "src_007",
+    "text": "Each party acknowledges that the Confidential Information it may receive from the other party may include material non-public information regarding the other party, the disclosure of which is prohibited under the Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015. Each party agrees that it shall not trade in the securities of the other party while in possession of such material non-public information, and shall ensure that its employees and agents comply with applicable insider trading laws and regulations.",
+    "clause_type": "confidentiality",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Material non-public information (MNPI) clause sourced from SEC Mutual NDA, adapted for Indian law with SEBI (Prohibition of Insider Trading) Regulations, 2015 instead of US securities law. Critical for Indian NDAs between listed companies — violation can result in SEBI penalties and criminal prosecution under SEBI Act S.24.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Technology Research Corp./Coleman Cable Mutual NDA (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/741556/000119312511094801/dex99e3.htm"
+  },
+  {
+    "id": "src_008",
+    "text": "The obligations of confidentiality and non-use under this Agreement shall survive the termination or expiration of this Agreement for a period of three (3) years from the date of such termination or expiration, except with respect to trade secrets, which shall continue to be protected for as long as such information qualifies as a trade secret under applicable law.",
+    "clause_type": "survival",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Survival clause with 3-year period and trade secret carve-out sourced from SEC-filed NDA, adapted for Indian context. Under Indian Contract Act S.27, a 3-year post-termination confidentiality period is reasonable and commonly enforced. The trade secret carve-out is consistent with protections under the Commercial Courts Act, 2015.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_009",
+    "text": "Each party represents and warrants that it has the full legal right, power, and authority to enter into this Agreement and to perform its obligations hereunder, and that the disclosure of Confidential Information by the Disclosing Party does not violate any agreement to which it is a party or any obligation of confidentiality owed to any third party.",
+    "clause_type": "representation",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Mutual representation and warranty clause sourced from SEC-filed NDA. Standard capacity and authority warranty consistent with Indian Contract Act S.11-12 (competency to contract) and S.19 (valid consent).",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Technology Research Corp./Coleman Cable Mutual NDA (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/741556/000119312511094801/dex99e3.htm"
+  },
+  {
+    "id": "src_010",
+    "text": "If the Receiving Party is required by applicable law, regulation, or court order to disclose any Confidential Information, it shall provide the Disclosing Party with prompt written notice of such requirement so that the Disclosing Party may seek a protective order or other appropriate remedy. If such protective order or other remedy is not obtained, the Receiving Party shall furnish only that portion of the Confidential Information that it is legally required to disclose and shall use reasonable efforts to obtain reliable assurance that confidential treatment will be accorded to the disclosed information.",
+    "clause_type": "confidentiality",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Compelled disclosure provision sourced from SEC-filed NDA. Standard carve-out for legally mandated disclosures. Important for Indian NDAs where disclosure may be required under RTI Act, 2005, SEBI regulations, or court orders under CPC.",
+    "contract_type": "NDA",
+    "source": "SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_011",
+    "text": "The Receiving Party shall maintain the confidentiality of all information disclosed by the Disclosing Party for a period of ninety-nine (99) years from the date of disclosure. The Receiving Party's obligations under this clause shall extend to all affiliates, subsidiaries, and successors of the Disclosing Party and shall not be limited by the termination of this Agreement.",
+    "clause_type": "confidentiality",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: A 99-year confidentiality period is grossly unreasonable under Indian law. Section 27 of the Indian Contract Act restrains trade beyond what is reasonable. Courts typically uphold 2-5 years for standard NDAs. This clause effectively creates a perpetual obligation that would likely be struck down as an unreasonable restraint of trade. Additionally, extending obligations to unlimited affiliates without consent is overbroad.",
+    "contract_type": "NDA",
+    "source": "Fabricated dangerous variant based on SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008) pattern",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_012",
+    "text": "The Receiving Party agrees that for a period of five (5) years following the termination of this Agreement, it shall not, directly or indirectly, engage in any business activity that competes with the business of the Disclosing Party anywhere in the world. This restriction shall apply to all lines of business currently conducted or contemplated by the Disclosing Party.",
+    "clause_type": "non_compete",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: A 5-year global non-compete is almost certainly unenforceable under Section 27 of the Indian Contract Act, which voids agreements that restrain trade. Indian courts have consistently held that non-compete clauses must be reasonable in duration (typically 6-12 months), geographic scope (typically same city), and scope of activity (specific competing activities). This clause fails all three reasonableness tests.",
+    "contract_type": "NDA",
+    "source": "Fabricated dangerous variant based on SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008) pattern",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_013",
+    "text": "The Receiving Party shall be liable for all losses, damages, costs, and expenses (including legal fees on a full indemnity basis) arising from any breach of this Agreement, without any limitation on the amount of such liability. The Receiving Party waives any right to claim that the losses are too remote or were not foreseeable.",
+    "clause_type": "liability",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Unlimited liability clause with no cap. Under Section 73 of the Indian Contract Act, damages are normally limited to those that are reasonably foreseeable. This clause attempts to override that principle and expose the Receiving Party to potentially catastrophic losses. Waiving remoteness of damage is particularly dangerous and unlikely to be enforced by Indian courts.",
+    "contract_type": "NDA",
+    "source": "Fabricated dangerous variant based on SEBI Master Service Agreement 2021 pattern",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_014",
+    "text": "The Disclosing Party may terminate this Agreement at any time without cause by providing written notice to the Receiving Party. Upon termination, the Receiving Party's confidentiality obligations shall continue in perpetuity. The Receiving Party shall have no right to terminate this Agreement except with the Disclosing Party's prior written consent.",
+    "clause_type": "termination",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Completely one-sided termination rights. The Disclosing Party can terminate at will while the Receiving Party cannot terminate without consent. Perpetual confidentiality obligations post-termination are unreasonable under Section 27 of the Indian Contract Act. This creates an unconscionable bargain that courts may set aside under S.23 ICA as opposed to public policy.",
+    "contract_type": "NDA",
+    "source": "Fabricated dangerous variant based on SEC EDGAR Filing - Hifn Inc./Exar Corp. NDA (2008) pattern",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_015",
+    "text": "This Agreement shall be governed by and construed in accordance with the laws of the State of New York, United States of America. Any disputes arising out of or in connection with this Agreement shall be resolved by binding arbitration administered by the International Chamber of Commerce (ICC) in New York, with proceedings conducted in English.",
+    "clause_type": "governing_law",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Foreign governing law and foreign arbitration venue. For an Indian NDA between Indian parties, this creates significant cost and access barriers. Indian parties would need to litigate in a foreign jurisdiction under unfamiliar law. Under Section 28 of the Indian Contract Act and the Arbitration and Conciliation Act 1996 S.2(2), Indian courts may retain supervisory jurisdiction for domestic disputes. Foreign arbitration for purely Indian disputes is highly disadvantageous.",
+    "contract_type": "NDA",
+    "source": "Fabricated dangerous variant — foreign jurisdiction clause (real pattern from international contracts)",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_016",
+    "text": "The Disclosing Party may assign this Agreement and its rights and obligations hereunder to any third party without the Receiving Party's consent. The Receiving Party may not assign this Agreement or any of its rights or obligations hereunder without the prior written consent of the Disclosing Party, which consent may be withheld in the Disclosing Party's sole discretion.",
+    "clause_type": "assignment",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "HIGH RISK: One-sided assignment rights. The Disclosing Party can freely assign to any third party (potentially a competitor or hostile entity) while the Receiving Party is locked in. Under Indian Contract Act S.40, obligations personal in nature cannot be assigned without consent. This asymmetry creates commercial unfairness.",
+    "contract_type": "NDA",
+    "source": "Fabricated dangerous variant based on SEC EDGAR Filing pattern",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1065246/000119312509046323/dex99e8.htm"
+  },
+  {
+    "id": "src_017",
+    "text": "Neither party's aggregate liability under this Agreement shall exceed the total fees paid or payable under this Agreement during the twelve (12) month period immediately preceding the event giving rise to the claim. In no event shall either party be liable for indirect, incidental, special, consequential, or punitive damages.",
+    "clause_type": "liability",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "LIMITATION OF LIABILITY — CRITICAL IF MISSING: Without a liability cap, parties are exposed to unlimited damages under Section 73 of the Indian Contract Act. This mutual limitation referencing 12-month fees is standard and essential for risk management. Sourced from SEBI MSA which mandates liability caps in vendor agreements.",
+    "contract_type": "NDA",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_018",
+    "text": "Any dispute, controversy, or claim arising out of or relating to this Agreement, or the breach thereof, shall be settled by arbitration administered in accordance with the Arbitration and Conciliation Act, 1996. The arbitration shall be conducted by a sole arbitrator appointed mutually by the parties. The seat of arbitration shall be New Delhi, India, and proceedings shall be in English. The arbitrator's award shall be final and binding and may be enforced in any court of competent jurisdiction in India.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "DISPUTE RESOLUTION — CRITICAL IF MISSING: Without an arbitration clause, parties must rely on Indian civil courts which have significant backlogs (average 3-5 years for resolution). Arbitration under the A&C Act 1996 is strongly preferred for commercial disputes in India. Sourced from SEBI MSA dispute resolution framework.",
+    "contract_type": "NDA",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_019",
+    "text": "This Agreement shall be governed by and construed in accordance with the laws of the Republic of India. The courts of New Delhi shall have exclusive jurisdiction over any disputes arising out of or in connection with this Agreement.",
+    "clause_type": "governing_law",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "GOVERNING LAW AND JURISDICTION — CRITICAL IF MISSING: Without a governing law clause, courts apply conflict of law rules creating uncertainty. Without a jurisdiction clause, CPC S.15-20 determines venue, which may be inconvenient. Sourced from SEBI MSA which specifies Indian law and Mumbai jurisdiction.",
+    "contract_type": "NDA",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_020",
+    "text": "If any provision of this Agreement is found to be invalid or unenforceable by a court of competent jurisdiction, the remaining provisions shall continue in full force and effect. The invalid provision shall be modified to the minimum extent necessary to make it valid and enforceable while preserving the parties' original intent.",
+    "clause_type": "severability",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "SEVERABILITY — IMPORTANT IF MISSING: Without severability, an invalid provision could invalidate the entire agreement. Under Section 23 of the Indian Contract Act, only the illegal/void portion should be severed, but an explicit clause provides clearer protection and avoids all-or-nothing outcomes.",
+    "contract_type": "NDA",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_021",
+    "text": "Landlord hereby leases to Tenant, and Tenant hereby leases from Landlord, the premises described as [full address including flat/house number, building name, street, locality, city, taluk, district, state, and pin code], together with all appurtenances, fixtures, and improvements thereon, comprising approximately [square footage] square feet of usable area, for residential purposes only.",
+    "clause_type": "property_description",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Premises description clause sourced from SEC-filed Commercial Lease, adapted for Indian residential rent agreements. Under TPA S.108, the premises must be clearly identifiable. Indian rent agreements require precise address including survey/khasra number, district, and state for registration under the Registration Act 1908.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_022",
+    "text": "Tenant shall pay to Landlord monthly rent of INR [amount], payable in advance on or before the 5th day of each calendar month. Rent shall be paid by bank transfer or UPI to the Landlord's designated bank account. A late fee of [X]% per month shall be charged on rent received after the due date. Payment of rent shall not be deemed acceptance of the premises or a waiver of any default by the Landlord.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Rent and payment terms sourced from SEC-filed Commercial Lease, adapted for Indian context with INR, UPI, and bank transfer. Under TPA S.108, the tenant's primary obligation is rent payment. The 5th-day due date is standard. Late fee clause must not be penal — under S.74 ICA, it must represent a genuine pre-estimate of loss.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_023",
+    "text": "Tenant shall deposit with Landlord a security deposit of INR [amount], equivalent to two (2) months' rent, at the time of execution of this Agreement. The security deposit shall be held by the Landlord without interest and shall be refunded to the Tenant within fifteen (15) days of the termination of the tenancy, after deducting any outstanding rent, unpaid utility charges, and the cost of repairs for damage to the premises beyond normal wear and tear. The Landlord shall provide an itemized statement of any deductions from the security deposit.",
+    "clause_type": "security_deposit",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Security deposit clause sourced from SEC-filed Commercial Lease, adapted with 2-month cap and 15-day refund period for Indian law. Multiple state rent control acts (Maharashtra, Karnataka, Tamil Nadu) restrict security deposits to 2-3 months. The Model Tenancy Act 2021 S.13 also caps deposits. Itemized deduction statement is best practice.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_024",
+    "text": "The term of this Lease shall be for a period of eleven (11) months commencing from [start date] and ending on [end date], unless earlier terminated in accordance with the terms hereof. Either party may renew this Agreement by mutual consent upon terms to be agreed upon in writing at least thirty (30) days before the expiration of the term.",
+    "clause_type": "term",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "11-month lease term with renewal option sourced from Indian practice and adapted from SEC Commercial Lease. Under the Registration Act 1908 S.17, leases exceeding 11 months must be registered. The 11-month structure avoids mandatory registration but must be genuinely intended — sham arrangements for avoiding registration are not protected. For longer terms, registration is mandatory.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018) / Indian Registration Act 1908",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_025",
+    "text": "The Landlord shall be responsible for all structural repairs to the premises including the roof, walls, foundation, and plumbing and electrical systems up to the point of delivery to the Tenant. The Tenant shall be responsible for maintaining the interior of the premises in good and clean condition and for all minor repairs and maintenance necessitated by the Tenant's use of the premises, including replacement of consumables and fixture maintenance. The Tenant shall promptly notify the Landlord of any structural defect or damage requiring the Landlord's attention.",
+    "clause_type": "maintenance",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Maintenance and repair obligations sourced from SEC-filed Commercial Lease, adapted with TPA S.108 references. Under TPA S.108, the landlord is obligated to keep the premises in habitable condition. The duty split (landlord for structural, tenant for interior/consumables) is standard and consistent with Indian practice.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_026",
+    "text": "The Tenant shall peaceably and quietly hold and enjoy the premises during the term of this Lease without any interruption or disturbance from the Landlord or any person claiming under the Landlord, provided that the Tenant pays the rent and performs and observes the covenants and conditions of this Lease.",
+    "clause_type": "quiet_enjoyment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Quiet enjoyment covenant sourced from SEC-filed Commercial Lease, consistent with TPA S.108 which provides that the lessee may hold the property without interruption. This is a fundamental right of a tenant under Indian law. Conditional on tenant's compliance with lease terms.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_027",
+    "text": "If the Tenant defaults in the payment of rent for a period exceeding fifteen (15) days after the due date, or breaches any material provision of this Agreement and fails to cure such breach within thirty (30) days after receiving written notice from the Landlord, the Landlord may terminate this Lease and recover possession of the premises in accordance with applicable law. The Landlord shall not use self-help measures, lock-out, or utility disconnection to evict the Tenant.",
+    "clause_type": "default",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Default and remedies clause sourced from SEC-filed Commercial Lease, adapted with Indian law protections. 15-day grace period for rent and 30-day cure period for other breaches is reasonable. The prohibition on self-help eviction is critical — Indian courts strongly disfavor forced eviction and require due process under state rent control acts.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_028",
+    "text": "The Tenant shall not make any alterations, additions, or improvements to the premises without the prior written consent of the Landlord, which consent shall not be unreasonably withheld for non-structural alterations. Any approved alterations shall become the property of the Landlord upon installation and shall not be removed by the Tenant at the end of the lease term unless the Landlord requests removal in writing at the time of approval.",
+    "clause_type": "alterations",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Alterations clause sourced from SEC-filed Commercial Lease, adapted with Indian TPA context. Standard requirement for landlord consent, with reasonableness requirement for non-structural changes. Under TPA S.108, the lessee must not erect any permanent structure without the lessor's consent. Fixture ownership upon installation follows Indian property law principles.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_029",
+    "text": "This Agreement shall be executed on stamp paper of appropriate value as per the Indian Stamp Act, 1899, and the applicable State Stamp Act. The Tenant shall bear the cost of stamp duty. This Agreement shall be registered with the Sub-Registrar having jurisdiction if the term exceeds eleven (11) months, as required under Section 17 of the Registration Act, 1908. The cost of registration shall be shared equally between the Landlord and the Tenant.",
+    "clause_type": "registration",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "REGISTRATION AND STAMP DUTY — CRITICAL IF MISSING: Unregistered rent agreements exceeding 11 months are inadmissible as evidence under S.49 Registration Act 1908 and cannot be enforced. Under-stamped agreements face penalties under S.34-35 Indian Stamp Act 1899. Sourced from SEBI MSA registration requirements and adapted for tenancy context.",
+    "contract_type": "Rent Agreement",
+    "source": "Indian Registration Act 1908 S.17 / Indian Stamp Act 1899",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_030",
+    "text": "The Landlord may terminate this Agreement and recover possession of the premises if the Tenant fails to pay rent within seven (7) days of the due date. The Landlord shall have the right to lock the premises, disconnect utilities, and seize the Tenant's belongings to recover unpaid rent. The Tenant waives all rights to notice and cure period.",
+    "clause_type": "default",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: 7-day eviction with no cure period, self-help measures (lock-out, utility disconnection, seizure of belongings), and waiver of notice — all are illegal under Indian law. State rent control acts mandate proper notice periods (typically 15-30 days) and prohibit self-help eviction. Utility disconnection violates basic habitability rights under TPA S.108. Seizure of belongings may constitute criminal trespass and theft under IPC S.378/441.",
+    "contract_type": "Rent Agreement",
+    "source": "Fabricated dangerous variant — illegal eviction clause",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_031",
+    "text": "The Tenant shall pay a security deposit of INR [amount], equivalent to twelve (12) months' rent. The security deposit shall be non-refundable and shall not be returned under any circumstances, including upon lawful termination of the tenancy. The Tenant acknowledges that the security deposit constitutes additional rent and is forfeited to the Landlord upon execution of this Agreement.",
+    "clause_type": "security_deposit",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: 12-month non-refundable security deposit is illegal under multiple Indian state laws. The Maharashtra Rent Control Act limits deposits to a reasonable amount; Karnataka caps at 3 months; the Model Tenancy Act 2021 S.13 caps at 2 months for residential. A non-refundable deposit is an unfair trade practice under Consumer Protection Act 2019 and may be void under S.23 ICA as opposed to public policy.",
+    "contract_type": "Rent Agreement",
+    "source": "Fabricated dangerous variant — illegal security deposit clause",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_032",
+    "text": "Any dispute arising out of this Agreement shall be resolved by arbitration under the Arbitration and Conciliation Act, 1996, conducted in [City], [State]. The courts of [District], [State] shall have exclusive jurisdiction over any proceedings relating to this Agreement.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "JURISDICTION AND DISPUTE RESOLUTION — CRITICAL IF MISSING: Without jurisdiction and dispute resolution clauses, the Tenant may be forced to litigate in a distant city. Under CPC S.15-20, suits for immovable property may be filed where the property is situated, but explicit jurisdiction removes ambiguity. Arbitration is strongly preferred over civil court litigation in India.",
+    "contract_type": "Rent Agreement",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_033",
+    "text": "The Landlord may increase the rent by [X]% per annum, or by the Consumer Price Index (CPI) increase, whichever is higher, upon each anniversary of the commencement date. Any such increase shall be communicated to the Tenant in writing at least thirty (30) days prior to the effective date of such increase.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Rent escalation clause sourced from SEC Commercial Lease, adapted for Indian context with CPI reference. Annual escalation between 5-10% is standard in Indian rent agreements. The 30-day notice requirement provides the Tenant adequate time to prepare. Must comply with state rent control act limits where applicable.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_034",
+    "text": "The Tenant shall not sublet, assign, or otherwise transfer the premises or any part thereof to any third party without the prior written consent of the Landlord, which consent shall not be unreasonably withheld. The Landlord may condition consent upon the sub-tenant or assignee executing an agreement to be bound by the terms of this Lease.",
+    "clause_type": "assignment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Subletting and assignment restriction sourced from SEC Commercial Lease, consistent with TPA S.108 which prohibits transfer without lessor's consent. The reasonableness requirement protects the Tenant from arbitrary refusal. Under Indian law, the landlord cannot unreasonably withhold consent to sublet.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_035",
+    "text": "The Tenant shall use the premises solely for residential purposes and shall not use the premises for any unlawful, hazardous, or objectionable purpose, or for any purpose that may cause nuisance, annoyance, or disturbance to other occupants of the building or neighboring properties.",
+    "clause_type": "use",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Use restriction clause sourced from SEC Commercial Lease, adapted for residential context. Standard in Indian rent agreements. Under TPA S.108, the lessee must not use the property for a purpose other than agreed. Nuisance prohibition is consistent with S.268 IPC and nuisance law principles.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_036",
+    "text": "The Landlord shall be responsible for payment of property tax, building insurance, and society/maintenance charges. The Tenant shall be responsible for electricity charges, water charges, gas charges, internet/telephone charges, and any other utility charges consumed during the tenancy period. Each party shall pay such charges promptly to avoid penalties or disconnection.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Utility and charges allocation sourced from SEC Commercial Lease, adapted for Indian residential context. Standard allocation where landlord pays property tax and building-level charges while tenant pays consumption-based utilities. Consistent with TPA S.108 and Indian rental practice.",
+    "contract_type": "Rent Agreement",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_037",
+    "text": "Neither party shall be liable for any failure or delay in performing its obligations under this Agreement due to a Force Majeure Event, including but not limited to acts of God, natural disasters, war, terrorism, civil unrest, pandemic, epidemic, government sanctions, regulatory actions, or labor disputes, provided that the affected party notifies the other party within ten (10) business days and uses reasonable efforts to mitigate the impact.",
+    "clause_type": "force_majeure",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "FORCE MAJEURE — CRITICAL IF MISSING: Without force majeure, parties remain liable for non-performance during extraordinary circumstances. Essential for Indian rent agreements given monsoon disruptions, strikes (bandhs), pandemic lockdowns, and regulatory changes. Sourced from SEBI MSA.",
+    "contract_type": "Rent Agreement",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_038",
+    "text": "The Landlord may unilaterally increase the rent by any amount at any time without notice. The Tenant shall not be entitled to any reduction in rent for any reason, including non-habitable conditions, structural defects, or failure of essential services.",
+    "clause_type": "payment",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Unilateral rent increase without notice or limit is unconscionable. Under state rent control acts, rent increases are regulated and require notice periods. Denying rent reduction for non-habitable conditions violates TPA S.108 which requires the lessor to maintain the premises in a habitable condition. This clause is likely void under S.23 ICA.",
+    "contract_type": "Rent Agreement",
+    "source": "Fabricated dangerous variant — unconscionable rent increase clause",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_039",
+    "text": "This Agreement constitutes the entire agreement between the parties and supersedes all prior oral or written agreements, representations, and understandings relating to the subject matter hereof. No modification of this Agreement shall be valid unless in writing and signed by both parties.",
+    "clause_type": "entire_agreement",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "ENTIRE AGREEMENT — IMPORTANT IF MISSING: Without this clause, prior oral agreements or WhatsApp/email communications could be used to contradict the written agreement. Under Indian Evidence Act S.91-92, written agreements generally supersede oral ones, but an explicit clause removes ambiguity. Sourced from SEBI MSA.",
+    "contract_type": "Rent Agreement",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_040",
+    "text": "All notices required under this Agreement shall be in writing and shall be deemed sufficiently given when sent by registered post with acknowledgment due, or by email with read receipt confirmation, to the addresses specified in this Agreement. Either party may change its notice address by providing written notice to the other party.",
+    "clause_type": "notice",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "NOTICE PROVISION — IMPORTANT IF MISSING: Without a notice clause, there is no clear mechanism for communicating about breaches, terminations, or rent demands. Indian law requires proper notice for eviction (typically 15-30 days under state rent acts). A notice clause ensures compliance and creates evidence of communication.",
+    "contract_type": "Rent Agreement",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_041",
+    "text": "The Property subject to this Agreement is described as follows: [full description including survey/khasra/gata number, plot number, area (in square feet/square meters and acres/bighas), boundaries (north, south, east, west), village/town, taluk/tehsil, district, state, and details from the revenue records], as more particularly described in the Schedule attached hereto and forming an integral part of this Agreement.",
+    "clause_type": "property_description",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Property description clause sourced from SEC Real Estate Purchase Agreement, adapted with Indian land record terminology (khasra/gata/survey numbers, bighas). Under TPA S.54, property must be sufficiently described for a valid sale. Registration Act S.21 also requires property description. Incomplete descriptions can render a sale deed void or unregistrable.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_042",
+    "text": "The total purchase price for the Property shall be INR [amount]. The Purchaser shall pay an earnest money deposit of INR [amount] (being 10% of the purchase price) upon execution of this Agreement. The balance purchase price of INR [amount] shall be paid by bank draft or electronic transfer at the time of execution and registration of the Sale Deed. All payments shall be made through banking channels and not in cash, in compliance with the Income Tax Act, 1961 and the Prevention of Money Laundering Act, 2002.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Purchase price and payment terms sourced from SEC Real Estate Purchase Agreement, adapted with Indian law requirements. Mandatory banking channel payment prevents black money issues under PMLA 2002 and Income Tax Act S.269SS (prohibiting cash loans/deposits above INR 20,000). The 10% earnest money is standard Indian practice.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_043",
+    "text": "The Vendor warrants and represents that: (a) the Vendor has good, marketable, and absolute title to the Property free from all encumbrances, liens, charges, mortgages, attachments, and claims; (b) the Vendor has the full right, power, and authority to sell and convey the Property; (c) the Property is not subject to any acquisition proceedings under the Land Acquisition Act, 1894 or the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013; (d) there are no pending litigation, disputes, or claims affecting the Property; and (e) all necessary consents, permissions, and approvals for the sale have been obtained.",
+    "clause_type": "title_verification",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Title warranties sourced from SEC Real Estate Purchase Agreement, adapted with Indian law references (Land Acquisition Acts, encumbrances). Under TPA S.55, the seller is obligated to disclose material defects and ensure the buyer is not in possession of any encumbrance. These warranties are essential for buyer protection in Indian property transactions.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_044",
+    "text": "The Property is sold subject to such easements, rights of way, and restrictions as are presently of record and as are visible on the Property. The Vendor shall disclose all known easements and restrictions affecting the Property in writing prior to the closing date. The Purchaser acknowledges that the Property may be subject to public utility easements and municipal bylaws applicable to the zone in which the Property is situated.",
+    "clause_type": "easement",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Easements clause sourced from SEC Real Estate Purchase Agreement, adapted with Indian Easements Act 1882 references. Under the Indian Easements Act, easements can be express, implied, or prescribed. Full disclosure by the vendor is critical — undisclosed easements can significantly reduce property value and usage rights.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_045",
+    "text": "The closing of the sale shall take place on or before [date], at the office of the Sub-Registrar having jurisdiction, at which time: (a) the Vendor shall execute and register the Sale Deed in favour of the Purchaser; (b) the Purchaser shall pay the balance purchase price; (c) the Vendor shall deliver vacant possession of the Property along with all original title documents, keys, and encumbrance certificates; and (d) the parties shall bear their respective stamp duty and registration costs as per applicable law.",
+    "clause_type": "possession",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Closing conditions sourced from SEC Real Estate Purchase Agreement, adapted for Indian registration process. Under Registration Act S.17, sale of immovable property must be registered. Under TPA S.55, delivery of possession and title documents is the seller's obligation. Stamp duty allocation follows State Stamp Acts.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_046",
+    "text": "The Vendor shall provide the Purchaser with an encumbrance certificate for the preceding thirty (30) years from the Sub-Registrar's office, confirming that the Property is free from all encumbrances, mortgages, liens, and attachments. If any encumbrance is discovered prior to closing, the Purchaser may: (a) deduct the amount necessary to discharge the encumbrance from the purchase price; (b) require the Vendor to discharge the encumbrance prior to closing; or (c) terminate this Agreement and receive a full refund of the earnest money deposit with interest at 12% per annum.",
+    "clause_type": "encumbrance",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "ENCUMBRANCE CERTIFICATE — CRITICAL IF MISSING: Without an encumbrance check, the purchaser may inherit unknown mortgages, liens, or litigation. The 30-year encumbrance certificate from the Sub-Registrar is standard Indian practice. Under TPA S.55, the seller must disclose all encumbrances. Failure to verify can result in the purchaser being bound by prior charges under S.54 TPA.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018) / Indian Registration Act 1908",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_047",
+    "text": "The Vendor shall indemnify and hold harmless the Purchaser from and against all losses, damages, costs, expenses (including reasonable legal fees), and claims arising from: (a) any breach of the Vendor's warranties or representations under this Agreement; (b) any undisclosed encumbrance or defect in title; (c) any claim by a third party asserting rights over the Property; and (d) any taxes, dues, or charges relating to the Property accrued prior to the date of sale.",
+    "clause_type": "indemnity",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Indemnity clause sourced from SEBI Master Service Agreement and adapted for property sale context with ICA S.124 references. Under S.124 ICA, a contract by which one party promises to save the other from loss is a contract of indemnity. This clause protects the purchaser from post-sale claims and pre-sale liabilities — essential in Indian property transactions where title disputes are common.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_048",
+    "text": "This Agreement and the Sale Deed shall be registered with the Sub-Registrar having jurisdiction within four (4) months from the date of execution, as required under Section 17 of the Registration Act, 1908. The stamp duty shall be paid as per the applicable State Stamp Act. Failure to register shall render the transfer ineffective against the Purchaser and inadmissible as evidence under Section 49 of the Registration Act, 1908.",
+    "clause_type": "registration",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "REGISTRATION — CRITICAL IF MISSING: Sale of immovable property valued above INR 100 must be registered under S.17 Registration Act 1908. Unregistered sale deeds are invalid under S.47 and inadmissible as evidence under S.49. This is a mandatory legal requirement that cannot be waived. Sourced from Registration Act 1908 and Indian practice.",
+    "contract_type": "Sale of Land/Property",
+    "source": "Indian Registration Act 1908 S.17, S.49",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_049",
+    "text": "The Property is sold on an 'as-is-where-is' basis. The Vendor makes no warranties or representations regarding the condition, title, or fitness of the Property for any purpose. The Purchaser has inspected the Property and accepts it in its current condition with all faults and defects, whether latent or patent. The Purchaser shall have no recourse against the Vendor for any defect, encumbrance, or deficiency in the Property.",
+    "clause_type": "title_verification",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: 'As-is-where-is' clause attempts to disclaim all warranties including title. Under TPA S.55, the seller has an obligation to disclose material defects and cannot contract out of latent defect liability. This clause may be void under S.23 ICA as opposed to public policy, especially for latent defects that the seller knew or ought to have known. Indian courts have held that title warranties cannot be waived for immovable property.",
+    "contract_type": "Sale of Land/Property",
+    "source": "Fabricated dangerous variant — as-is-where-is property sale",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_050",
+    "text": "The purchase price shall be paid entirely in cash. The parties agree not to report the full transaction value to any authority and to execute a separate sale deed at a lower value for registration purposes. The Purchaser acknowledges that the actual consideration is higher than the value stated in the sale deed.",
+    "clause_type": "payment",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Cash payment and under-reporting of property value is ILLEGAL under Indian law. This constitutes: (a) tax evasion under Income Tax Act S.269SS and S.269T (cash transactions above INR 20,000 prohibited); (b) stamp duty fraud under State Stamp Acts; (c) potential money laundering under PMLA 2002; and (d) conspiracy to defraud under IPC S.120A. Under-reporting is also penalized under Income Tax Act S.56(2)(x) for inadequate consideration.",
+    "contract_type": "Sale of Land/Property",
+    "source": "Fabricated dangerous variant — illegal cash payment and under-reporting",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_051",
+    "text": "Any dispute arising out of this Agreement shall be resolved by arbitration under the Arbitration and Conciliation Act, 1996, conducted in [City], [State]. The courts of [District], [State] shall have exclusive jurisdiction over all proceedings relating to this Agreement, including enforcement of the arbitral award.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "JURISDICTION AND DISPUTE RESOLUTION — CRITICAL IF MISSING: Without jurisdiction and dispute resolution, the purchaser may face significant uncertainty. Under CPC S.15-20, suits for immovable property can be filed where the property is situated. Explicit jurisdiction avoids disputes about venue. Arbitration under A&C Act 1996 is preferred over civil litigation for property disputes.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_052",
+    "text": "The Purchaser may terminate this Agreement if: (a) the Vendor fails to provide clear marketable title; (b) the Vendor breaches any material representation or warranty; (c) any encumbrance is discovered that the Vendor fails to discharge; or (d) the Vendor fails to deliver possession on the closing date. Upon termination, the Vendor shall refund the entire earnest money deposit with interest at 12% per annum within fifteen (15) days.",
+    "clause_type": "termination",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Purchaser termination rights sourced from SEC Real Estate Purchase Agreement, adapted for Indian context. Under Specific Relief Act 1963 S.20, specific performance is discretionary, so termination with refund is a practical remedy. The 12% interest on earnest money is consistent with Indian court precedents on refund of earnest money deposits.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_053",
+    "text": "The Vendor shall deliver the Property in the same condition as on the date of execution of this Agreement, reasonable wear and tear excepted. The Vendor shall not create any new encumbrance, charge, or lien on the Property between the date of this Agreement and the closing date. The Vendor shall maintain the Property and pay all taxes, dues, and charges accruing up to the date of sale.",
+    "clause_type": "possession",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Interim obligations clause sourced from SEC Real Estate Purchase Agreement, adapted for Indian context. Under TPA S.55, the seller must take care of the property and pay all charges until delivery. This prevents the vendor from encumbering or degrading the property between agreement and closing.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_054",
+    "text": "The Vendor shall provide the Purchaser with all original title documents, prior sale deeds, property tax receipts for the preceding three (3) years, latest encumbrance certificate, approved building plan, completion certificate (if applicable), occupancy certificate, and no-objection certificate from the housing society or residents' welfare association, if any, at the time of closing.",
+    "clause_type": "title_verification",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "TITLE DOCUMENT DELIVERY — CRITICAL IF MISSING: Without a comprehensive list of documents to be delivered at closing, the purchaser may discover missing documentation after registration. Under TPA S.55, the seller must produce all documents of title. Missing documents can create title disputes and difficulties in future resale. Sourced from Indian property law practice.",
+    "contract_type": "Sale of Land/Property",
+    "source": "Transfer of Property Act 1882 S.55 / Indian Registration Act 1908",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_055",
+    "text": "If the Vendor fails to complete the sale on the closing date, the Purchaser shall be entitled to: (a) specific performance of the Agreement under Section 20 of the Specific Relief Act, 1963; or (b) terminate this Agreement and receive a refund of the earnest money deposit with interest at 18% per annum, together with damages for breach. The Vendor shall not be entitled to forfeit the earnest money deposit unless the Purchaser fails to perform its obligations under this Agreement.",
+    "clause_type": "default",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Vendor default remedies sourced from SEC Real Estate Purchase Agreement, adapted with Indian Specific Relief Act S.20 reference. Specific performance is a key remedy for immovable property in India. The 18% interest on default is consistent with Indian court precedents. Under TPA S.55, the seller's breach entitles the buyer to specific performance or damages.",
+    "contract_type": "Sale of Land/Property",
+    "source": "SEC EDGAR Filing - Real Estate Purchase Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1654595/000114420418052591/tv503983_ex10-21.htm"
+  },
+  {
+    "id": "src_056",
+    "text": "Each Partner shall contribute capital to the firm as follows: Partner A — INR [amount] in cash; Partner B — INR [amount] in cash and/or property valued at INR [amount]. All capital contributions shall be made within [X] days of the execution of this Agreement. The capital account of each Partner shall be maintained in the books of the firm and shall be credited with contributions and profits and debited with withdrawals and losses.",
+    "clause_type": "capital_contribution",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Capital contribution clause sourced from SEC Operating Agreement (LLC), adapted for Indian Partnership Act context. Under Partnership Act S.13, partners may contribute capital in money or property. Clear capital accounts are essential for determining each partner's share. Without this, disputes arise about contribution obligations and profit entitlement.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_057",
+    "text": "The net profits and losses of the firm shall be shared among the Partners in the following ratio: Partner A — [X]%; Partner B — [Y]%. In the absence of any express agreement, profits and losses shall be shared equally among all Partners as provided under Section 13 of the Indian Partnership Act, 1932. The firm's accounts shall be maintained on an accrual basis and shall be closed and balanced as on 31st March each year.",
+    "clause_type": "profit_sharing",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Profit/loss sharing clause sourced from SEC Operating Agreement, adapted with Partnership Act S.13 reference. Under S.13, in the absence of agreement, profits are shared equally regardless of capital contribution. This clause provides certainty and avoids the default equal-sharing rule. Annual closing on March 31 aligns with Indian financial year.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_058",
+    "text": "The management of the firm shall be vested in all Partners collectively. Day-to-day operations shall be managed by [named Partner(s)] with full authority to bind the firm in routine matters. For major decisions including but not limited to: (a) acquisition or disposal of immovable property; (b) borrowing exceeding INR [amount]; (c) admission of a new partner; (d) commencement of a new line of business; and (e) filing or settlement of legal proceedings — the consent of all Partners holding at least [X]% of the capital shall be required.",
+    "clause_type": "management",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Management and voting clause sourced from SEC Operating Agreement, adapted for Indian Partnership Act. Under Partnership Act S.12, every partner has a right to take part in the conduct of the business. S.13 provides that differences are to be decided by majority, but nature of business change requires consent of all. This clause balances day-to-day efficiency with partner consent for major decisions.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_059",
+    "text": "No Partner shall transfer, assign, mortgage, pledge, or otherwise encumber their interest in the firm without the prior written consent of all other Partners. If any Partner receives a bona fide offer from a third party to purchase their interest, the other Partners shall have a right of first refusal on the same terms and conditions within thirty (30) days of receiving notice of such offer.",
+    "clause_type": "transfer_restriction",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Transfer restriction with right of first refusal sourced from SEC Operating Agreement, adapted for Indian Partnership Act. Under Partnership Act S.29, a partner cannot transfer their interest to make the transferee a partner without consent. The transferee only gets the right to receive the transferring partner's profits. This clause strengthens that default position and provides a practical ROFR mechanism.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_060",
+    "text": "The firm may be dissolved upon: (a) the happening of any event making the partnership unlawful under Section 36 of the Indian Partnership Act, 1932; (b) the written agreement of all Partners; (c) the death or insolvency of any Partner, unless otherwise agreed; or (d) a court order under Section 44 of the Indian Partnership Act. Upon dissolution, the assets of the firm shall be applied first to payment of debts and liabilities of the firm, then to repayment of capital contributions, and the residue shall be distributed among the Partners in their profit-sharing ratio.",
+    "clause_type": "dissolution",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Dissolution clause sourced from SEC Operating Agreement, adapted with Indian Partnership Act S.36-44 references. Under S.36-44, dissolution can occur by agreement, by notice (in partnership at will), by death/insolvency, or by court order. The waterfall distribution (debts → capital → residue) is standard and consistent with S.48 of the Partnership Act.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011) / Indian Partnership Act 1932 S.36-44",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_061",
+    "text": "The firm shall be registered under Section 69 of the Indian Partnership Act, 1932 with the Registrar of Firms of the State in which the firm's principal place of business is situated. The Partners shall execute and file the partnership deed and all required forms within thirty (30) days of the execution of this Agreement. Failure to register the firm shall not invalidate the partnership but shall bar the firm from filing suits against third parties under Section 69(2) of the Indian Partnership Act.",
+    "clause_type": "registration",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "REGISTRATION — CRITICAL IF MISSING: Under S.69 of the Indian Partnership Act, an unregistered firm cannot file a suit against third parties to enforce contractual rights. This is a severe disability. While the firm can still be formed and operate, it cannot seek judicial remedies for breach of contract. Registration is not mandatory for formation but is essential for legal enforcement.",
+    "contract_type": "Partnership Agreement",
+    "source": "Indian Partnership Act 1932 S.69",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_062",
+    "text": "Each Partner shall devote their full time, attention, and skill to the business of the firm and shall not, during the continuation of the partnership, directly or indirectly, engage in any other business activity competing with the firm's business without the prior written consent of the other Partners.",
+    "clause_type": "non_compete",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Duty of devotion and non-compete sourced from SEC Operating Agreement, adapted for Indian Partnership Act. Under Partnership Act S.16(b), a partner must not carry on a competing business without consent. This duty applies during the partnership and is an exception to the general rule under ICA S.27. Post-partnership non-compete clauses are treated differently and must be reasonable.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_063",
+    "text": "The Partners agree that the liability of each Partner for the debts and obligations of the firm shall be joint and several, as provided under Section 25 of the Indian Partnership Act, 1932. Each Partner's personal assets shall be available to satisfy the firm's debts to the extent the firm's assets are insufficient.",
+    "clause_type": "liability",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Joint and several liability clause referencing Partnership Act S.25. Under S.25, every partner is liable jointly with all other partners and also severally for all acts of the firm done while they are a partner. This is the default position under Indian partnership law and cannot be varied as against third parties.",
+    "contract_type": "Partnership Agreement",
+    "source": "Indian Partnership Act 1932 S.25",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_064",
+    "text": "The profits of the firm shall be shared in the ratio of 90:10 between Partner A and Partner B, notwithstanding that both Partners have contributed equal capital and devote equal time to the business. Partner B shall have no right to inspect the books of account of the firm.",
+    "clause_type": "profit_sharing",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Grossly unequal profit sharing (90:10) with equal capital contribution and equal effort is unconscionable. Under Partnership Act S.13, in the absence of agreement, profits are shared equally. While parties can agree to unequal sharing, a 90:10 split with equal contribution raises serious concerns about unequal bargaining power under S.16 ICA. Denying the right to inspect books violates S.12(d) of the Partnership Act, which is a statutory right that cannot be contracted away.",
+    "contract_type": "Partnership Agreement",
+    "source": "Fabricated dangerous variant — unfair profit sharing with denial of statutory rights",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_065",
+    "text": "Each Partner shall be jointly and severally liable for all obligations of the firm without any limitation. In addition, each Partner shall be personally liable for the individual debts and obligations of every other Partner, including personal debts unrelated to the firm's business.",
+    "clause_type": "liability",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: While Partnership Act S.25 imposes joint and several liability for the firm's acts, it does NOT extend to personal debts of individual partners. This clause attempts to make each partner a guarantor for every other partner's personal debts, which is an extraordinary and dangerous obligation. This is not a standard feature of partnership law and creates unlimited personal exposure.",
+    "contract_type": "Partnership Agreement",
+    "source": "Fabricated dangerous variant — unlimited cross-liability for personal debts",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_066",
+    "text": "Any Partner may withdraw from the firm by giving sixty (60) days' prior written notice to all other Partners. Upon withdrawal, the outgoing Partner's capital account shall be settled within ninety (90) days of the effective date of withdrawal, and the outgoing Partner shall be entitled to their capital contribution plus their share of accumulated profits or minus their share of accumulated losses, as determined by the most recent audited accounts.",
+    "clause_type": "termination",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Voluntary withdrawal provision sourced from SEC Operating Agreement, adapted for Indian Partnership Act. Under S.32, a partner may retire with the consent of all other partners or per the partnership deed. The 60-day notice and 90-day settlement period provide reasonable transition time. This is more flexible than the default requirement of unanimous consent.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_067",
+    "text": "The books of account of the firm shall be maintained at the principal place of business and shall be open to inspection by any Partner or their authorized representative during business hours. The accounts shall be audited annually by a Chartered Accountant in practice within the meaning of the Chartered Accountants Act, 1949, and a copy of the audited accounts shall be furnished to each Partner within six (6) months of the end of each financial year.",
+    "clause_type": "management",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Accounting and audit clause sourced from SEC Operating Agreement, adapted with Indian CA Act reference. Under Partnership Act S.12(d), every partner has a right to inspect and copy the books. Annual audit by a qualified CA under the CA Act 1949 provides independent verification. The 6-month timeline aligns with Income Tax Act filing deadlines.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_068",
+    "text": "No Partner shall, without the prior written consent of all other Partners: (a) borrow or lend money on behalf of the firm; (b) enter into any partnership or joint venture on behalf of the firm; (c) assign or transfer their partnership interest; (d) withdraw capital from the firm; or (e) pledge or mortgage any asset of the firm.",
+    "clause_type": "management",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Restricted activities requiring unanimous consent sourced from SEC Operating Agreement, adapted for Indian Partnership Act. Under S.19, an act of a partner that goes beyond the implied authority does not bind the firm. This clause makes the boundaries explicit and prevents any single partner from taking actions that could fundamentally alter the firm's obligations.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEC EDGAR Filing - Operating Agreement LLC (2011)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_069",
+    "text": "Any dispute arising out of this Agreement shall be resolved by arbitration under the Arbitration and Conciliation Act, 1996, conducted in [City], [State]. The courts of [District], [State] shall have exclusive jurisdiction over all proceedings relating to this Agreement.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "JURISDICTION AND DISPUTE RESOLUTION — CRITICAL IF MISSING: Without this clause, partnership disputes may be resolved through civil court litigation which can take years. Under S.69 Partnership Act, only a registered firm can file suit — making arbitration even more critical. Sourced from SEBI MSA.",
+    "contract_type": "Partnership Agreement",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_070",
+    "text": "The Managing Partner may admit new partners, change the profit-sharing ratio, borrow unlimited amounts, mortgage firm property, and dissolve the firm at any time, without the consent of the other Partners. The other Partners shall have no right to object to or veto any such action.",
+    "clause_type": "management",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Concentrating all partnership powers in one managing partner eliminates the fundamental principle of mutual agency under Indian Partnership Act S.18. Under S.12, every partner has the right to participate in management. Under S.13, changes to the nature of the business require consent of all partners. This clause attempts to override statutory protections and creates a dictatorship within the partnership, which may be void under S.23 ICA.",
+    "contract_type": "Partnership Agreement",
+    "source": "Fabricated dangerous variant — unilateral management control",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1525737/000119312511189547/dex38.htm"
+  },
+  {
+    "id": "src_071",
+    "text": "The Employee shall receive a gross monthly salary of INR [amount] payable in arrears on the last working day of each calendar month, subject to applicable tax deductions at source under the Income Tax Act, 1961, and other statutory deductions including Provident Fund under the EPF & MP Act, 1952, and ESI under the ESI Act, 1948. The Employee shall also be entitled to annual increments as per the Employer's appraisal policy.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Compensation clause sourced from SEC Employment Agreement, adapted with Indian statutory deduction references (PF, ESI, TDS). Under the Payment of Wages Act 1936, wages must be paid before the 7th/10th of the following month. The EPF & MP Act 1952 mandates 12% employer + 12% employee contribution. ESI Act 1948 applies to establishments with 10+ employees. All statutory deductions are mandatory and cannot be waived.",
+    "contract_type": "Employment Agreement",
+    "source": "SEC EDGAR Filing - Employment Agreement (2004)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_072",
+    "text": "Either party may terminate the employment by providing thirty (30) days' prior written notice or payment in lieu of notice. The Employer may terminate employment without notice in cases of gross misconduct including but not limited to: (a) fraud, dishonesty, or theft; (b) willful insubordination; (c) habitual late attendance or absenteeism after written warning; (d) disclosure of confidential information; or (e) conviction for a criminal offense involving moral turpitude. Termination shall comply with the Industrial Disputes Act, 1947 where applicable.",
+    "clause_type": "termination",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Termination clause sourced from SEC Employment Agreement, adapted with Indian labor law references. Under the Industrial Disputes Act 1947 S.25F, workmen (as defined) cannot be retrenched without 30 days' notice and prior permission from the appropriate government (for establishments with 100+ workers). Defined gross misconduct grounds are consistent with Standing Orders under the Industrial Employment (Standing Orders) Act 1946.",
+    "contract_type": "Employment Agreement",
+    "source": "SEC EDGAR Filing - Employment Agreement (2004)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_073",
+    "text": "All intellectual property created, conceived, developed, or reduced to practice by the Employee, either alone or jointly with others, during the term of employment and in the course of duties or using the Employer's resources, facilities, or information, shall be the sole and exclusive property of the Employer. The Employee acknowledges that such works constitute works made in the course of employment under Section 2(d)(vi) of the Copyright Act, 1957, and the Employer shall be the first owner thereof. The Employee hereby assigns all right, title, and interest in such intellectual property to the Employer and agrees to execute all documents necessary to perfect the Employer's ownership. The Employee's pre-existing intellectual property shall remain the Employee's property.",
+    "clause_type": "ip",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "IP assignment clause sourced from SEC Employment Agreement, adapted with Copyright Act S.2(d)(vi) reference. Under S.17, the author is the first owner of copyright, except in the case of employer-employee relationships under S.17 proviso — the employer is the first owner. The assignment must comply with S.19 (written, specific rights, territorial extent). The pre-existing IP carve-out is critical to avoid confiscating the employee's prior work.",
+    "contract_type": "Employment Agreement",
+    "source": "SEC EDGAR Filing - Employment Agreement (2004)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_074",
+    "text": "The Employee shall not, during the term of employment and for a period of six (6) months following the termination of employment, directly or indirectly engage in any business activity that directly competes with the Employer within the same city as the Employer's principal place of business. This restriction is limited to the specific business activities in which the Employee was directly involved during the last twelve (12) months of employment.",
+    "clause_type": "non_compete",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Non-compete clause sourced from SEC Employment Agreement, adapted with narrow scope for Indian enforceability. A 6-month, same-city non-compete limited to activities the employee was involved in is at the boundary of enforceability under ICA S.27. Indian courts distinguish between during-employment restrictions (always valid) and post-employment restrictions (strictly scrutinized). This narrow drafting maximizes enforceability.",
+    "contract_type": "Employment Agreement",
+    "source": "SEC EDGAR Filing - Employment Agreement (2004)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_075",
+    "text": "The Employee shall not, during the term of employment and for a period of two (2) years thereafter, disclose any Confidential Information of the Employer to any third party, except as required in the performance of the Employee's duties or as required by law. Confidential Information includes trade secrets, customer lists, pricing strategies, technical know-how, business plans, and any information designated as confidential by the Employer.",
+    "clause_type": "confidentiality",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Post-employment confidentiality clause sourced from SEC Employment Agreement, adapted for Indian context. A 2-year post-employment confidentiality period is reasonable and likely enforceable under Indian law, unlike non-compete clauses. Under ICA S.27, confidentiality obligations are treated more favorably than non-compete obligations because they protect trade secrets rather than restraining trade.",
+    "contract_type": "Employment Agreement",
+    "source": "SEC EDGAR Filing - Employment Agreement (2004)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_076",
+    "text": "The Employee agrees that for a period of five (5) years following the termination of employment, regardless of the reason for termination, the Employee shall not, directly or indirectly, engage in any business activity that competes with the Employer anywhere in the world, including but not limited to any business the Employer is contemplating entering.",
+    "clause_type": "non_compete",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: A 5-year worldwide non-compete is almost certainly void under Section 27 of the Indian Contract Act. Indian courts have consistently held that post-employment non-compete clauses are unenforceable unless they are reasonable in duration (typically 6-12 months), geography (typically same city), and scope (specific competing activities). This clause fails all three reasonableness tests. 'Contemplated business' adds further vagueness.",
+    "contract_type": "Employment Agreement",
+    "source": "Fabricated dangerous variant based on SEC Employment Agreement (2004) pattern",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_077",
+    "text": "The Employee shall maintain strict confidentiality of all information relating to the Employer's business for a period of ninety-nine (99) years following the termination of employment. This obligation shall apply regardless of whether such information is marked confidential and shall extend to all information the Employee encounters during employment, including publicly available information.",
+    "clause_type": "confidentiality",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: 99-year post-employment confidentiality is grossly unreasonable. While courts may uphold longer confidentiality for genuine trade secrets, a blanket 99-year period for all information (including publicly available information) is unenforceable under ICA S.27. Including publicly available information negates the purpose of a confidentiality clause and creates impossible compliance obligations.",
+    "contract_type": "Employment Agreement",
+    "source": "Fabricated dangerous variant based on SEC Employment Agreement (2004) pattern",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_078",
+    "text": "The Employee shall not be entitled to any notice period or payment in lieu thereof. The Employer may terminate employment at any time, for any reason or no reason, without any liability. The Employee waives all rights under the Industrial Disputes Act, 1947 and all other labor laws.",
+    "clause_type": "termination",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Waiver of all labor law protections is unenforceable under Indian law. The Industrial Disputes Act 1947 protections for workmen are statutory rights that cannot be waived by contract. The Payment of Wages Act, PF Act, ESI Act, and Maternity Benefits Act all provide non-waivable protections. Under S.23 ICA, agreements that defeat the provisions of law are void.",
+    "contract_type": "Employment Agreement",
+    "source": "Fabricated dangerous variant — illegal labor law waiver",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_079",
+    "text": "Any dispute arising out of this Agreement shall be resolved by arbitration under the Arbitration and Conciliation Act, 1996, conducted in [City], [State]. The Labour Court having jurisdiction over the Employer's registered office shall have exclusive jurisdiction over employment-related disputes, subject to the provisions of the Industrial Disputes Act, 1947.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "JURISDICTION AND DISPUTE RESOLUTION — CRITICAL IF MISSING: Without jurisdiction and dispute resolution, the employee may face uncertainty about where to file claims. Under the Industrial Disputes Act 1947, workmen have specific forums (Labour Court, Industrial Tribunal). Non-workmen must approach civil courts. An explicit clause avoids confusion and ensures access to appropriate forums.",
+    "contract_type": "Employment Agreement",
+    "source": "SEBI Master Service Agreement 2021 / Industrial Disputes Act 1947",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_080",
+    "text": "The Employee shall be entitled to paid leave as follows: (a) earned/privilege leave of [X] days per year, accumulating up to a maximum of [Y] days; (b) sick leave of [X] days per year; (c) casual leave of [X] days per year; and (d) maternity/paternity leave as per the Maternity Benefit Act, 2017. Unused earned leave may be encashed at the time of separation at the rate of last drawn basic salary.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Leave entitlement clause sourced from SEC Employment Agreement, adapted with Indian statutory references. Under the Factories Act 1948 S.79, workers are entitled to earned leave. The Maternity Benefit Act 2017 provides 26 weeks paid maternity leave. Leave encashment is governed by state shop and establishment acts. Standard and compliant.",
+    "contract_type": "Employment Agreement",
+    "source": "SEC EDGAR Filing - Employment Agreement (2004)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1141197/000110313204000018/exhibit101.pdf"
+  },
+  {
+    "id": "src_081",
+    "text": "Landlord hereby leases to Tenant, and Tenant hereby leases from Landlord, the commercial premises located at [full address including building name, floor, unit/suite number, street, area, city, district, state, pin code], comprising approximately [square footage] square feet of carpet area as per RERA definition, for commercial/office use only. The premises include [X] designated parking spaces in the building's parking area.",
+    "clause_type": "property_description",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Premises description clause sourced from SEC-filed Commercial Lease, adapted with Indian RERA carpet area definition. Under TPA S.108, premises must be clearly identifiable. RERA 2016 defines carpet area as the net usable floor area. Parking allocation is important in Indian commercial leases. Registration under Registration Act S.17 is required for leases exceeding 11 months.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_082",
+    "text": "Tenant shall pay to Landlord base monthly rent of INR [amount] per square foot of carpet area, totaling INR [amount] per month, payable in advance on or before the 5th day of each calendar month. Rent shall be paid by bank transfer to the Landlord's designated account. In addition to base rent, Tenant shall pay a proportionate share of building maintenance charges, property tax, and common area maintenance (CAM) charges as determined by the building management.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Commercial rent with CAM charges sourced from SEC-filed Commercial Lease, adapted for Indian practice. Per-square-foot pricing is standard in Indian commercial leases. CAM charges are common in managed buildings. Under TPA S.108 and Shop & Establishment Acts, rent terms must be explicit. All charges beyond base rent should be itemized to avoid disputes.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_083",
+    "text": "Tenant shall deposit with Landlord a security deposit of INR [amount], equivalent to three (3) months' rent and CAM charges, at the time of execution of this Lease. The security deposit shall not bear interest and shall be refunded within thirty (30) days after the expiration or earlier termination of the Lease, after deducting any outstanding rent, unpaid charges, and the cost of repairing damage beyond normal wear and tear. The Landlord shall provide an itemized statement of deductions.",
+    "clause_type": "security_deposit",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Security deposit clause sourced from SEC-filed Commercial Lease, adapted with 3-month cap for Indian commercial leases. Commercial lease deposits of 3-6 months are common in India. The 30-day refund timeline and itemized deductions are best practices. Unlike residential leases, there is no statutory cap on commercial deposits in most states, but courts may treat excessive deposits as unconscionable.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_084",
+    "text": "The initial term of this Lease shall be for a period of three (3) years and [X] months commencing from [start date] and ending on [end date]. The Tenant shall have the option to renew this Lease for one additional term of three (3) years upon the same terms and conditions, provided that the Tenant gives written notice of its intention to renew at least ninety (90) days prior to the expiration of the initial term. Rent for the renewal term shall be increased by [X]% over the rent payable during the last year of the initial term.",
+    "clause_type": "term",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Lease term with renewal option sourced from SEC-filed Commercial Lease, adapted for Indian 3+3 year commercial lease structure. Commercial leases typically span 3-9 years in India. The 90-day renewal notice is standard. Rent escalation on renewal is market practice. Under Registration Act S.17, leases exceeding 11 months must be registered; this 3-year term requires mandatory registration.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_085",
+    "text": "The Landlord shall be responsible for maintaining the structural components of the building including the roof, exterior walls, foundation, and common areas including lifts, lobbies, corridors, staircases, and parking areas. The Tenant shall maintain the interior of the leased premises in good condition and shall, at its own cost, carry out all non-structural repairs, painting, and interior maintenance. The Tenant shall promptly notify the Landlord of any structural defect, water leakage, or damage requiring the Landlord's attention.",
+    "clause_type": "maintenance",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Maintenance obligations sourced from SEC-filed Commercial Lease, adapted for Indian commercial buildings. Under TPA S.108, the lessor must keep the property in a habitable and usable condition. The structural/interior split is standard. Common area maintenance by the landlord is critical in multi-tenant commercial buildings. Lift and common facility maintenance is governed by state building bylaws.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_086",
+    "text": "Tenant shall not make any alterations, additions, or improvements to the leased premises without the prior written consent of the Landlord. Tenant shall not make any structural alterations under any circumstances. All approved alterations shall be performed by licensed contractors in compliance with applicable municipal building bylaws, the National Building Code of India, and fire safety regulations. Upon termination, the Landlord may require the Tenant to restore the premises to its original condition at the Tenant's expense, or the alterations shall become the Landlord's property.",
+    "clause_type": "alterations",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Alterations clause sourced from SEC-filed Commercial Lease, adapted with Indian building code references. Under TPA S.108, the lessee must not erect permanent structures without consent. National Building Code and municipal bylaw compliance is mandatory. Fire safety compliance under the National Building Code and state fire service acts is critical for commercial premises. Restoration obligation at termination is standard.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_087",
+    "text": "The Tenant shall peaceably and quietly hold and enjoy the leased premises during the term of this Lease without any interruption or disturbance from the Landlord or any person claiming under the Landlord, subject to the Tenant's compliance with the terms of this Lease. The Landlord shall not obstruct the Tenant's access to the premises or interfere with the Tenant's business operations conducted in accordance with this Lease.",
+    "clause_type": "quiet_enjoyment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Quiet enjoyment covenant sourced from SEC-filed Commercial Lease, consistent with TPA S.108 which provides the lessee the right to hold the property without interruption. Essential for commercial tenants who need uninterrupted business operations. Conditional on tenant's compliance — the landlord may act against non-compliant tenants.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_088",
+    "text": "The occurrence of any of the following shall constitute an event of default: (a) failure to pay rent within fifteen (15) days after the due date; (b) failure to perform any other obligation under this Lease for thirty (30) days after written notice; (c) abandonment of the premises; (d) bankruptcy or insolvency of the Tenant; or (e) subletting without consent. Upon default, the Landlord may: (i) terminate this Lease; (ii) re-enter and take possession of the premises in accordance with applicable law; or (iii) pursue any other remedy available at law or in equity. The Landlord shall not use self-help eviction, lock-out, or utility disconnection.",
+    "clause_type": "default",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Default and remedies clause sourced from SEC-filed Commercial Lease, adapted with Indian law protections. 15-day grace for rent and 30-day cure for other breaches is reasonable. The prohibition on self-help is critical — under TPA S.106-108 and state rent acts, eviction must follow due process. Commercial tenants also have protections under the Specific Relief Act S.20 (specific performance) and cannot be forcibly evicted.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_089",
+    "text": "The Tenant shall use the premises solely for the purpose of [specified commercial purpose] and for no other purpose without the prior written consent of the Landlord. The Tenant shall comply with all applicable laws, including the Shops and Establishments Act of the applicable State, municipal bylaws, fire safety regulations, environmental regulations, and any requirements of the local municipal corporation or gram panchayat. The Tenant shall obtain all necessary licenses and permits for its business operations.",
+    "clause_type": "use",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Use restriction and compliance clause sourced from SEC-filed Commercial Lease, adapted with Indian regulatory references. Under TPA S.108, the lessee must not use the property for a purpose other than agreed. The Shops & Establishments Act registration is mandatory for commercial operations. Municipal and fire safety compliance is legally required. The Tenant bears responsibility for business-specific licenses.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_090",
+    "text": "The Landlord may increase the rent by [X]% per annum on each anniversary of the commencement date. If the parties cannot agree on rent for the renewal term, the rent shall be determined by a mutually agreed valuer or, failing agreement, by a valuer appointed by the local chapter of the Institution of Valuers, based on prevailing market rates for comparable commercial premises in the same locality.",
+    "clause_type": "payment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Rent escalation and valuation mechanism sourced from SEC-filed Commercial Lease, adapted with Indian Institution of Valuers reference. Annual escalation of 5-15% is standard in Indian commercial leases. The valuer mechanism for renewal rent prevents deadlock. Under TPA S.106, rent for commercial leases is negotiable.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_091",
+    "text": "The Tenant shall not assign this Lease or sublet the premises or any part thereof without the prior written consent of the Landlord, which consent shall not be unreasonably withheld. Any attempted assignment or subletting without consent shall be void. In the event of any permitted assignment or subletting, the original Tenant shall remain liable under this Lease unless expressly released by the Landlord in writing.",
+    "clause_type": "assignment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Assignment and subletting restriction sourced from SEC-filed Commercial Lease, consistent with TPA S.108. Under Indian law, the lessee cannot transfer without lessor's consent. The reasonableness requirement protects commercial tenants who may need to restructure. Continuing liability of the original tenant is standard unless novation occurs under ICA S.62.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_092",
+    "text": "The Landlord may lock the premises and disconnect electricity, water, and other essential services if the Tenant is in default of any obligation under this Lease. The Landlord may seize and sell the Tenant's inventory, equipment, and fixtures to recover unpaid rent. The Tenant waives all notice and cure periods.",
+    "clause_type": "default",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Self-help eviction with utility disconnection and seizure of property is ILLEGAL under Indian law. Under TPA S.108 and state rent control acts, eviction must follow due legal process. Utility disconnection violates the tenant's right to peaceful enjoyment under TPA S.108. Seizure and sale of the tenant's property may constitute criminal trespass (IPC S.441) and theft (IPC S.378). Waiver of notice and cure periods is unenforceable.",
+    "contract_type": "Commercial Lease",
+    "source": "Fabricated dangerous variant — illegal self-help commercial eviction",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_093",
+    "text": "This Lease shall be registered with the Sub-Registrar having jurisdiction under Section 17 of the Registration Act, 1908, as the term exceeds eleven (11) months. The stamp duty shall be paid as per the applicable State Stamp Act. The cost of registration and stamp duty shall be borne by the Tenant. This Lease shall be executed on non-judicial stamp paper of appropriate value.",
+    "clause_type": "registration",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "REGISTRATION — CRITICAL IF MISSING: Commercial leases exceeding 11 months must be registered under S.17 Registration Act 1908. An unregistered commercial lease cannot be used as evidence under S.49. This is especially important for commercial tenants who need an enforceable lease for business licenses, bank loans, and regulatory compliance. Sourced from Indian Registration Act and commercial practice.",
+    "contract_type": "Commercial Lease",
+    "source": "Indian Registration Act 1908 S.17",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_094",
+    "text": "Any dispute arising out of this Lease shall be resolved by arbitration under the Arbitration and Conciliation Act, 1996, conducted in [City], [State]. The courts of [District], [State] shall have exclusive jurisdiction over all proceedings relating to this Lease.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "JURISDICTION AND DISPUTE RESOLUTION — CRITICAL IF MISSING: Without this, commercial lease disputes go to civil courts with 3-5 year timelines. Under CPC S.15-20, property-related suits may be filed where the property is located, but explicit jurisdiction removes ambiguity. Arbitration is strongly preferred for commercial lease disputes in India.",
+    "contract_type": "Commercial Lease",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_095",
+    "text": "The Landlord shall ensure that the building complies with all applicable fire safety regulations, structural safety norms, and accessibility requirements under the Rights of Persons with Disabilities Act, 2016. The Landlord shall maintain valid fire safety certificates, building occupancy certificates, and all other regulatory approvals required for the building's use as commercial premises.",
+    "clause_type": "warranty",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Building compliance clause sourced from SEC Commercial Lease, adapted with Indian regulatory requirements. Fire safety compliance under the National Building Code and state fire service acts is mandatory. The RPWD Act 2016 mandates accessibility. Valid fire NOC and occupancy certificate are prerequisites for commercial operations. The landlord's warranty on these is essential for the tenant's business continuity.",
+    "contract_type": "Commercial Lease",
+    "source": "SEC EDGAR Filing - Commercial Lease Agreement (2018)",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1659617/000165961718000056/exh101leaseagreement5300me.htm"
+  },
+  {
+    "id": "src_096",
+    "text": "This Agreement shall be governed by and construed in accordance with the laws of the Republic of India. The courts of competent jurisdiction in [City], [State] shall have exclusive jurisdiction over all disputes arising out of or in connection with this Agreement. For purposes of this Agreement, the expression 'courts of competent jurisdiction' shall mean the courts as determined under the Code of Civil Procedure, 1908, Sections 15 through 20.",
+    "clause_type": "governing_law",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "GOVERNING LAW AND JURISDICTION — CRITICAL IF MISSING: Without governing law, courts apply conflict of law rules creating uncertainty. Without jurisdiction, CPC S.15-20 determines venue, which may be inconvenient. For Indian parties, Indian law should always be specified. This is a universal clause required in all contract types. Sourced from SEBI MSA.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_097",
+    "text": "Any dispute, controversy, or claim arising out of or relating to this Agreement, or the breach, termination, or invalidity thereof, shall be resolved first through good faith negotiation between senior executives of both parties for a period of thirty (30) days. If the dispute is not resolved through negotiation, it shall be referred to binding arbitration in accordance with the Arbitration and Conciliation Act, 1996. The arbitration shall be conducted by a sole arbitrator appointed in accordance with the said Act. The seat of arbitration shall be [City], India, and proceedings shall be in English. The arbitrator's award shall be final and binding.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "MULTI-TIER DISPUTE RESOLUTION — CRITICAL IF MISSING: Without dispute resolution, parties must rely on Indian civil courts with significant backlogs. The negotiation-then-arbitration structure is recommended by SEBI and is standard in Indian commercial contracts. Under A&C Act 1996, arbitral awards are enforceable and can be challenged only on limited grounds under S.34. Sourced from SEBI MSA.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_098",
+    "text": "Each party shall indemnify, defend, and hold harmless the other party and its officers, directors, employees, and agents from and against any and all claims, losses, damages, liabilities, costs, and expenses (including reasonable legal fees) arising out of or in connection with any breach of this Agreement by the indemnifying party, provided that the indemnified party provides prompt written notice of the claim and reasonable cooperation in the defense thereof.",
+    "clause_type": "indemnity",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Mutual indemnification clause sourced from SEBI Vendor Agreement, consistent with ICA S.124. Under S.124, a contract by which one party promises to save the other from loss caused by the conduct of the promisor is a contract of indemnity. Mutual indemnification is standard and balanced. The notice and cooperation conditions are reasonable prerequisites. Sourced from SEBI Vendor Agreement.",
+    "contract_type": "General",
+    "source": "SEBI Vendor Agreement 2020",
+    "source_url": "https://www.sebi.gov.in/sebi_data/tenderfiles/feb-2020/1581679689032.pdf"
+  },
+  {
+    "id": "src_099",
+    "text": "Neither party's aggregate liability under this Agreement shall exceed the total fees paid or payable under this Agreement during the twelve (12) month period immediately preceding the event giving rise to the claim. In no event shall either party be liable for any indirect, incidental, special, consequential, or punitive damages, regardless of the cause of action or theory of liability, even if such party has been advised of the possibility of such damages.",
+    "clause_type": "liability",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "LIMITATION OF LIABILITY — CRITICAL IF MISSING: Without a liability cap, parties face unlimited damages under ICA S.73. The 12-month fee reference cap is standard in commercial contracts and mandated by SEBI in vendor agreements. The exclusion of consequential damages is commonly enforced by Indian courts when reasonable and not unconscionable. Sourced from SEBI Vendor Agreement.",
+    "contract_type": "General",
+    "source": "SEBI Vendor Agreement 2020",
+    "source_url": "https://www.sebi.gov.in/sebi_data/tenderfiles/feb-2020/1581679689032.pdf"
+  },
+  {
+    "id": "src_100",
+    "text": "Neither party shall be liable for any failure or delay in performing its obligations under this Agreement to the extent that such failure or delay results from a Force Majeure Event. Force Majeure Event means any event beyond the reasonable control of the affected party, including but not limited to: acts of God, natural disasters, war, terrorism, civil unrest, pandemic, epidemic, government sanctions, regulatory actions, strikes, lockouts, or labor disputes. The affected party shall promptly notify the other party of the Force Majeure Event and its expected duration, and shall use reasonable efforts to mitigate the impact. If the Force Majeure Event continues for more than ninety (90) days, either party may terminate this Agreement without liability.",
+    "clause_type": "force_majeure",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Force majeure clause sourced from SEBI Master Service Agreement, adapted with comprehensive Indian event list. The 90-day termination right is a standard safety valve. Under ICA S.56, contracts become void if an event makes performance impossible (doctrine of frustration). Force majeure clauses provide more predictable outcomes than reliance on S.56 alone. The pandemic/epidemic inclusion is post-COVID best practice.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_101",
+    "text": "If any provision of this Agreement is held to be invalid, illegal, or unenforceable by a court of competent jurisdiction, the remaining provisions shall continue in full force and effect, and the invalid provision shall be modified to the minimum extent necessary to make it valid and enforceable while preserving the parties' original intent.",
+    "clause_type": "severability",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "SEVERABILITY — IMPORTANT IF MISSING: Without severability, an invalid provision could invalidate the entire agreement. Under S.23 ICA, only the illegal/void portion should be severed, but an explicit clause provides clearer protection and avoids all-or-nothing outcomes. Standard in all Indian commercial contracts. Sourced from SEBI MSA.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_102",
+    "text": "This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior or contemporaneous oral or written agreements, representations, warranties, and understandings relating thereto. No amendment or modification of this Agreement shall be valid or binding unless made in writing and signed by authorized representatives of both parties.",
+    "clause_type": "entire_agreement",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "ENTIRE AGREEMENT AND AMENDMENT — CRITICAL IF MISSING: Without entire agreement, prior oral agreements or communications could contradict the written contract. Under Indian Evidence Act S.91-92, written agreements supersede oral ones, but an explicit clause removes ambiguity. The written amendment requirement prevents claims of oral modifications. Sourced from SEBI MSA.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_103",
+    "text": "Neither party may assign this Agreement or any of its rights or obligations hereunder without the prior written consent of the other party, which consent shall not be unreasonably withheld, conditioned, or delayed. Notwithstanding the foregoing, either party may assign this Agreement to an affiliate or to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets, provided that the assignee assumes all obligations under this Agreement.",
+    "clause_type": "assignment",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Assignment restriction with change-of-control carve-out sourced from SEBI Master Service Agreement. Under ICA S.40, personal obligations cannot be assigned without consent. This balanced clause prohibits assignment without consent while allowing it for legitimate corporate restructuring. The assumption of obligations by the assignee is a key protection. Sourced from SEBI MSA.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_104",
+    "text": "All notices required or permitted under this Agreement shall be in writing and shall be deemed sufficiently given when: (a) delivered personally, upon receipt; (b) sent by registered post with acknowledgment due, three (3) business days after posting; or (c) sent by email with read receipt confirmation, upon confirmation of receipt. Notices shall be addressed to the parties at the addresses specified in this Agreement. Either party may change its notice address by providing written notice to the other party.",
+    "clause_type": "notice",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Notice provision sourced from SEBI Master Service Agreement. Standard Indian notice clause using registered post with AD, which creates legal evidence of delivery under the Indian Evidence Act. The 3-business-day deemed delivery for registered post is reasonable. Email with read receipt is increasingly accepted in Indian practice. Sourced from SEBI MSA.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_105",
+    "text": "Each party represents and warrants that: (a) it is duly organized, validly existing, and in good standing under the laws of India; (b) it has the full legal right, power, and authority to enter into this Agreement and to perform its obligations hereunder; (c) the execution and performance of this Agreement does not violate any law, regulation, or agreement to which it is a party; and (d) this Agreement constitutes a valid and binding obligation enforceable in accordance with its terms.",
+    "clause_type": "representation",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Mutual representations and warranties sourced from SEBI Master Service Agreement. Standard capacity, authority, non-contravention, and enforceability warranties. Under ICA S.11-12, parties must be competent to contract. Under S.19, consent must be free. These warranties provide contractual remedies if representations are false, supplementing statutory protections.",
+    "contract_type": "General",
+    "source": "SEBI Master Service Agreement 2021",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_106",
+    "text": "The Receiving Party shall comply with all applicable data protection laws in connection with its handling of Confidential Information that constitutes personal data, including the Information Technology Act, 2000, the IT (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, and the Digital Personal Data Protection Act, 2023, where applicable. Each party shall be responsible for its own compliance with applicable data protection laws with respect to personal data in its possession or control.",
+    "clause_type": "data_protection",
+    "risk_tier": "HIGH_RISK_IF_MISSING",
+    "risk_explanation": "DATA PROTECTION — CRITICAL IF MISSING: Under the IT Act 2000 S.43A, mishandling personal data can result in penalties up to INR 5 crore. The SPDI Rules 2011 require reasonable security practices. The Digital Personal Data Protection Act 2023 imposes obligations on data fiduciaries. Non-compliance can result in penalties up to INR 250 crore under S.33 of the DPDPA. This clause is essential for any contract involving personal data.",
+    "contract_type": "General",
+    "source": "SEBI Vendor Agreement 2020 / IT Act 2000",
+    "source_url": "https://www.sebi.gov.in/sebi_data/tenderfiles/feb-2020/1581679689032.pdf"
+  },
+  {
+    "id": "src_107",
+    "text": "This Agreement and the rights and obligations of the parties hereunder shall be governed by and construed in accordance with the laws of England and Wales. Any disputes shall be submitted to the exclusive jurisdiction of the courts of London, England. The parties irrevocably waive any objection to the jurisdiction of the English courts.",
+    "clause_type": "governing_law",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Foreign governing law and foreign jurisdiction for what is presumably an Indian contract. This creates significant cost and access barriers for the Indian party. Under ICA S.28, parties cannot wholly oust Indian court jurisdiction for disputes arising in India. Under A&C Act S.2(2), Indian courts retain supervisory jurisdiction for domestic arbitrations. Indian parties would need to litigate in a foreign country under unfamiliar law, creating severe practical disadvantage.",
+    "contract_type": "General",
+    "source": "Fabricated dangerous variant — foreign jurisdiction clause",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_108",
+    "text": "Any disputes arising out of this Agreement shall be resolved by binding arbitration administered by the London Court of International Arbitration (LCIA). The arbitration shall be conducted in London, England, and the language of the arbitration shall be English. The arbitrator's decision shall be final and binding. Each party shall bear its own costs of arbitration.",
+    "clause_type": "dispute_resolution",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Foreign arbitration in London for an Indian contract creates significant cost barriers. Under A&C Act 1996 S.2(2), international commercial arbitration is available only when at least one party is foreign. For purely domestic disputes, Indian arbitration is mandatory. Foreign arbitration also makes enforcement in India subject to the New York Convention requirements under S.44-49 A&C Act, adding complexity and cost.",
+    "contract_type": "General",
+    "source": "Fabricated dangerous variant — foreign arbitration clause",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_109",
+    "text": "The [dominant party] reserves the right to amend, modify, or supplement this Agreement at any time by providing written notice to the other party. Such amendments shall be deemed accepted if the other party does not object in writing within five (5) business days of receiving such notice. Continued performance under this Agreement after receipt of any amendment shall constitute acceptance of such amendment.",
+    "clause_type": "amendment",
+    "risk_tier": "HIGH_RISK",
+    "risk_explanation": "CRITICAL RISK: Unilateral amendment right with short objection window and deemed acceptance by performance. Under Indian contract law, amendments require mutual consent under ICA S.62-63. A 5-day opt-out window is insufficient for meaningful review. Deemed acceptance by continued performance is coercive — the other party may have no practical choice but to continue. This clause effectively allows one party to unilaterally rewrite the contract.",
+    "contract_type": "General",
+    "source": "Fabricated dangerous variant — unilateral amendment clause",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2021/AnnexureVIIIDraftMasterAgreement_p.pdf"
+  },
+  {
+    "id": "src_110",
+    "text": "The Broker shall comply with all applicable provisions of the Securities and Exchange Board of India (Stock Brokers) Regulations, 1992, and the SEBI (Broker-Client) Model Agreement, as amended from time to time. The Broker shall not charge any fees or commissions other than those disclosed and agreed upon in the Client Registration Form. The Broker shall maintain segregation of client funds and securities as required under SEBI regulations and shall not use client assets for its own purposes.",
+    "clause_type": "compliance",
+    "risk_tier": "STANDARD",
+    "risk_explanation": "Broker compliance clause sourced from SEBI Broker-Client Model Agreement. Under SEBI regulations, brokers must comply with the model agreement, maintain segregation of client funds, and not charge undisclosed fees. Non-compliance can result in SEBI penalties, suspension of registration, and criminal prosecution. This clause is mandatory for broker-client relationships in India.",
+    "contract_type": "General",
+    "source": "SEBI Broker-Client Model Agreement",
+    "source_url": "https://www.sebi.gov.in/sebi_data/commondocs/ann3_p.pdf"
+  }
+]
