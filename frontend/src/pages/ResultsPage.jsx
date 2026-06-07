@@ -39,13 +39,16 @@ export default function ResultsPage() {
   const [redlineClause, setRedlineClause] = useState(null);
   const [loaded, setLoaded] = useState(false);
   const redlineRef = useRef(null);
+  const [downloadingDoc, setDownloadingDoc] = useState(false);
+  const [downloadingReport, setDownloadingReport] = useState(false);
+
+  const filename_base = filename ? filename.replace(/\.[^.]+$/, '') : 'document';
 
   // Redirect if no results
   useEffect(() => {
     if (!results) {
       navigate('/');
     } else {
-      // Trigger animations after mount
       const timer = setTimeout(() => setLoaded(true), 100);
       return () => clearTimeout(timer);
     }
@@ -85,7 +88,6 @@ export default function ResultsPage() {
       );
     }
 
-    // Sort: highest risk first
     filtered.sort((a, b) => (b.risk?.risk_score || 0) - (a.risk?.risk_score || 0));
     return filtered;
   }, [clauses, riskFilter, searchQuery]);
@@ -115,25 +117,19 @@ export default function ResultsPage() {
     window.open(`${API_URL}/analyze/${analysisId}/export`, '_blank');
   };
 
-  const [downloadingDoc, setDownloadingDoc] = useState(false);
-  const [downloadingReport, setDownloadingReport] = useState(false);
-
   const handleDownloadCorrected = async () => {
     setDownloadingDoc(true);
     try {
-      const response = await fetch(`${API_URL}/analyze/${analysisId}/corrected-document`);
+      const cid = results?.contract_id || 'default';
+      const response = await fetch(`${API_URL}/analyze/${cid}/corrected-document`);
       if (!response.ok) throw new Error('Download failed');
       const blob = await response.blob();
-      const contentDisposition = response.headers.get('Content-Disposition');
-      let filename = `${filename_base}_corrected.pdf`;
-      if (contentDisposition) {
-        const match = contentDisposition.match(/filename[^;=\n]*=((['"]).*?\2|[^;\n]*)/);
-        if (match) filename = match[1].replace(/['"]/g, '');
-      }
       const url = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url; a.download = filename;
-      document.body.appendChild(a); a.click();
+      a.href = url;
+      a.download = `${filename_base}_corrected.docx`;
+      document.body.appendChild(a);
+      a.click();
       window.URL.revokeObjectURL(url);
       document.body.removeChild(a);
     } catch (err) {
@@ -146,13 +142,16 @@ export default function ResultsPage() {
   const handleDownloadReport = async () => {
     setDownloadingReport(true);
     try {
-      const response = await fetch(`${API_URL}/analyze/${analysisId}/report-pdf`);
+      const cid = results?.contract_id || 'default';
+      const response = await fetch(`${API_URL}/analyze/${cid}/report-pdf`);
       if (!response.ok) throw new Error('Download failed');
       const blob = await response.blob();
       const url = window.URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url; a.download = `LexGuard_Report_${analysisId?.slice(0, 8) || 'report'}.pdf`;
-      document.body.appendChild(a); a.click();
+      a.href = url;
+      a.download = `LexGuard_Report_${cid?.slice(0, 8) || 'report'}.pdf`;
+      document.body.appendChild(a);
+      a.click();
       window.URL.revokeObjectURL(url);
       document.body.removeChild(a);
     } catch (err) {
@@ -161,8 +160,6 @@ export default function ResultsPage() {
       setDownloadingReport(false);
     }
   };
-
-  const filename_base = filename ? filename.replace(/\.[^.]+$/, '') : 'document';
 
   // Format processing time
   const formatProcessingTime = (ms) => {
@@ -239,9 +236,9 @@ export default function ResultsPage() {
             onClick={handleDownloadCorrected}
             disabled={downloadingDoc}
             className="flex items-center gap-1.5 text-xs bg-emerald-800/60 hover:bg-emerald-700/70 text-emerald-300 px-3 py-1.5 rounded-lg border border-emerald-600/50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
-            title="Download corrected document with AI-suggested fixes applied (preserves original layout)"
+            title="Download corrected document with AI-suggested fixes applied"
           >
-            {downloadingDoc ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FileCheck className="w-3.5 h-3.5" />} 
+            {downloadingDoc ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FileCheck className="w-3.5 h-3.5" />}
             Corrected Doc
           </button>
           <button
@@ -250,7 +247,7 @@ export default function ResultsPage() {
             className="flex items-center gap-1.5 text-xs bg-blue-800/60 hover:bg-blue-700/70 text-blue-300 px-3 py-1.5 rounded-lg border border-blue-600/50 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             title="Download professional PDF analysis report"
           >
-            {downloadingReport ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FileDown className="w-3.5 h-3.5" />} 
+            {downloadingReport ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FileDown className="w-3.5 h-3.5" />}
             PDF Report
           </button>
         </div>
@@ -423,10 +420,7 @@ export default function ResultsPage() {
                 </h3>
                 <div className="space-y-4">
                   {contradictions.map((contra, i) => (
-                    <div
-                      key={i}
-                      className="bg-gray-900 rounded-lg p-4 contradiction-glow"
-                    >
+                    <div key={i} className="bg-gray-900 rounded-lg p-4 contradiction-glow">
                       <div className="flex items-center gap-2 mb-3 flex-wrap">
                         <ContradictionBadge severity={contra.severity} />
                         <span className="text-xs text-gray-400 capitalize">
@@ -438,9 +432,7 @@ export default function ResultsPage() {
                       </p>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                         <div className="bg-red-900/10 border border-red-800/20 rounded-lg p-3">
-                          <p className="text-[10px] text-red-400 font-semibold uppercase tracking-wide mb-1">
-                            Clause A
-                          </p>
+                          <p className="text-[10px] text-red-400 font-semibold uppercase tracking-wide mb-1">Clause A</p>
                           <p className="text-xs text-gray-400 line-clamp-3">
                             {contra.clause_a_text?.length > 150
                               ? contra.clause_a_text.slice(0, 150) + '...'
@@ -448,9 +440,7 @@ export default function ResultsPage() {
                           </p>
                         </div>
                         <div className="bg-orange-900/10 border border-orange-800/20 rounded-lg p-3">
-                          <p className="text-[10px] text-orange-400 font-semibold uppercase tracking-wide mb-1">
-                            Clause B
-                          </p>
+                          <p className="text-[10px] text-orange-400 font-semibold uppercase tracking-wide mb-1">Clause B</p>
                           <p className="text-xs text-gray-400 line-clamp-3">
                             {contra.clause_b_text?.length > 150
                               ? contra.clause_b_text.slice(0, 150) + '...'
@@ -476,7 +466,6 @@ export default function ResultsPage() {
                   <AlertTriangle className="w-4 h-4" /> Missing Standard Clauses
                 </h3>
                 <div className="space-y-2">
-                  {/* Use missing_clause_details if available, otherwise fall back to missing_clauses */}
                   {(missing_clause_details?.length > 0 ? missing_clause_details : (missing_clauses || []).map((name, i) => ({
                     clause_type: name,
                     display_name: name,
@@ -517,9 +506,7 @@ export default function ResultsPage() {
                             )}
                           </div>
                           {detail.suggestion && (
-                            <p className="text-xs text-gray-500 mt-1 leading-relaxed">
-                              {detail.suggestion}
-                            </p>
+                            <p className="text-xs text-gray-500 mt-1 leading-relaxed">{detail.suggestion}</p>
                           )}
                           {isJurisdiction && !detail.suggestion && (
                             <span className="text-red-400 text-xs">— Add Jurisdiction Clause</span>
@@ -660,7 +647,6 @@ export default function ResultsPage() {
           >
             {/* Compliance Score & Checks */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              {/* Compliance Gauge */}
               <div className="flex justify-center">
                 <ScoreGauge
                   score={complianceData.compliance_score || 0}
@@ -669,7 +655,6 @@ export default function ResultsPage() {
                 />
               </div>
 
-              {/* Pass/Fail Checks */}
               <div className="md:col-span-2 bg-gray-800 rounded-xl p-5">
                 <h3 className="text-sm font-medium text-gray-300 mb-4 flex items-center gap-2">
                   <ShieldCheck className="w-4 h-4 text-green-400" /> Compliance Checks
@@ -692,7 +677,6 @@ export default function ResultsPage() {
                     <span className="text-sm font-medium text-gray-300">{complianceData.checks_total || 0}</span>
                   </div>
                 </div>
-                {/* Progress bar */}
                 <div className="h-2 bg-gray-700 rounded-full overflow-hidden">
                   <div
                     className={`h-full rounded-full transition-all duration-700 ease-out ${
@@ -721,10 +705,7 @@ export default function ResultsPage() {
                 </h3>
                 <div className="space-y-2 max-h-64 overflow-y-auto pr-1">
                   {complianceData.violations.map((violation, i) => (
-                    <div
-                      key={i}
-                      className="flex items-start gap-3 p-3 bg-red-900/15 rounded-lg border border-red-800/15"
-                    >
+                    <div key={i} className="flex items-start gap-3 p-3 bg-red-900/15 rounded-lg border border-red-800/15">
                       <XCircle className="w-4 h-4 text-red-400 mt-0.5 shrink-0" />
                       <p className="text-sm text-gray-300 leading-relaxed">{violation}</p>
                     </div>
@@ -746,10 +727,7 @@ export default function ResultsPage() {
                 </h3>
                 <div className="space-y-2 max-h-64 overflow-y-auto pr-1">
                   {complianceData.recommendations.map((rec, i) => (
-                    <div
-                      key={i}
-                      className="flex items-start gap-3 p-3 bg-blue-900/15 rounded-lg border border-blue-800/15"
-                    >
+                    <div key={i} className="flex items-start gap-3 p-3 bg-blue-900/15 rounded-lg border border-blue-800/15">
                       <ChevronRight className="w-4 h-4 text-blue-400 mt-0.5 shrink-0" />
                       <p className="text-sm text-gray-300 leading-relaxed">{rec}</p>
                     </div>
@@ -805,7 +783,7 @@ export default function ResultsPage() {
             className="space-y-6"
             ref={redlineRef}
           >
-            {/* Missing clause redlines (jurisdiction & dispute resolution) - shown first */}
+            {/* Missing clause redlines */}
             {missingWithRedlines.length > 0 && (
               <div className="mb-6">
                 <h3 className="text-sm font-semibold text-red-400 mb-3 flex items-center gap-2">
@@ -865,7 +843,6 @@ export default function ResultsPage() {
                         transition={{ duration: 0.3, delay: i * 0.05 }}
                         className="bg-gray-800/30 rounded-lg border border-gray-700/50 overflow-hidden"
                       >
-                        {/* Redline Header: Issue + Risk */}
                         <div className="p-3 border-b border-gray-700/30">
                           <div className="flex items-center gap-2 mb-2">
                             <RiskBadge level={clause.risk?.risk_level} />
@@ -873,7 +850,6 @@ export default function ResultsPage() {
                               {clause.clause_type?.replace(/_/g, ' ')}
                             </span>
                           </div>
-                          {/* Structured Issue / Risk / Recommendation */}
                           <div className="grid grid-cols-1 md:grid-cols-3 gap-2 text-xs">
                             <div className="bg-red-900/15 border border-red-800/20 rounded p-2">
                               <span className="text-red-400 font-semibold uppercase tracking-wide block mb-0.5">Issue</span>
@@ -889,7 +865,6 @@ export default function ResultsPage() {
                             </div>
                           </div>
                         </div>
-                        {/* Diff View */}
                         <RedlineDiff
                           original={clause.text}
                           revised={clause.redline}
@@ -922,9 +897,9 @@ export default function ResultsPage() {
             <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wide">Legal Disclaimer</h4>
           </div>
           <p className="text-[11px] text-gray-500 leading-relaxed">
-            LexGuard is an AI-powered tool that provides preliminary contract risk analysis. It is <span className="text-gray-400 font-medium">NOT a substitute for professional legal advice</span>. 
-            The risk scores, compliance checks, and redline suggestions are generated by an AI model and may contain errors or omissions. 
-            Always consult a qualified Indian legal professional before making decisions based on this analysis. 
+            LexGuard is an AI-powered tool that provides preliminary contract risk analysis. It is <span className="text-gray-400 font-medium">NOT a substitute for professional legal advice</span>.
+            The risk scores, compliance checks, and redline suggestions are generated by an AI model and may contain errors or omissions.
+            Always consult a qualified Indian legal professional before making decisions based on this analysis.
             LexGuard does not establish an attorney-client relationship. Indian law references are provided for educational purposes only.
           </p>
         </div>
